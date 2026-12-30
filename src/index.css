@@ -448,8 +448,10 @@ textarea:focus-visible {
   top: 190px;
 }
 .chip-video {
-  left: 7px;
-  bottom: 70px;
+  
+  margin-bottom: 10rem !important;
+  z-index: 9 !important;
+  overflow: hidden;
 }
 .hero-spark {
   position: absolute;
