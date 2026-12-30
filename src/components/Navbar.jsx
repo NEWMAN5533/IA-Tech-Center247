@@ -1,5 +1,6 @@
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
+
 const links = [
   ["About", "#about"],
   ["Services", "#services"],
@@ -16,6 +17,8 @@ export default function Navbar({ menuOpen, setMenuOpen }) {
           <span className="brand-mark">IA<span>.</span></span>
           <span className="brand-copy">TECH CENTER<small>BUILD • CREATE • GROW</small></span>
         </a>
+
+   
         <button
           className="mobile-menu-toggle"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
