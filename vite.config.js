@@ -24,21 +24,21 @@ export default defineConfig({
 
         icons: [
           {
-            src: "/images/logon2.jpeg",
+            src: "/images/logo.png",
             sizes: "192x192",
-            type: "image/jpeg",
+            type: "image/png",
             purpose: "any",
           },
           {
-            src: "/images/logon2.jpeg",
+            src: "/images/logo.png",
             sizes: "512x512",
-            type: "image/jpeg",
+            type: "image/png",
             purpose: "any",
           },
           {
-            src: "/images/logon2.jpeg",
+            src: "/images/logo.png",
             sizes: "512x512",
-            type: "image/jpeg",
+            type: "image/png",
             purpose: "maskable",
           },
         ],
